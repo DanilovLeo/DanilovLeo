@@ -9,7 +9,7 @@ real business (franchise founder, P&L owner) — so I care about results, not ju
 production-ready services.
 
 ### Selected projects
-- **[sumerian_nlp](https://github.com/DanilovLeo/sumerian_nlp)** — Low-resource
+- **[sumerian-nlp](https://github.com/DanilovLeo/sumerian-nlp)** — Low-resource
   Sumerian→English MT. Fine-tuned ByT5 + back-translation; **exceeded the published
   COLING-2020 benchmark by ~5 BLEU (13a)**.
 - **[keyframe-selector](https://github.com/DanilovLeo/keyframe-selector)** — Keyframe
